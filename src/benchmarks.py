@@ -27,6 +27,7 @@ def power_law(n: int, exp:float, minimum: float = 1, maximum: float = inf) -> li
 def power_law_sum_defined(n: int, reqsum: int, exp:float, minimum: int = 1, maximum: int|None = None) -> list[int]:
     """
 
+
     Args:
         n (int): Number of observations in sample > 0 .
         reqsum (int): Sum of observations.
@@ -48,8 +49,9 @@ def power_law_sum_defined_no_n(reqsum:int, exp:float, minimum:int=1, maximum:int
     assert(reqsum == 0 or reqsum >= minimum)
     ma = reqsum if maximum == None else maximum
     so_far = 0
-    res = []
+    res: list[int] = []
     while so_far < reqsum:
+        pass
         
         
     
@@ -69,7 +71,7 @@ def lancichinetti(N: int, average_degree: float, mixing_parameter: float, gamma:
     while len(homeless) > 0:
         #homeless.sort(key=lambda x:random())
         assignment = choices(list(range(len(community_sizes))), k=len(homeless))
-        still_homeless = []
+        still_homeless: list[int] = []
         for node_i in homeless:
             if degrees_split[node_i][1] < community_sizes[assignment[node_i]]:
                 community_assignment[assignment[node_i]].append(node_i)
