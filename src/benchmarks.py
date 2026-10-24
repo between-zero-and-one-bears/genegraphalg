@@ -5,7 +5,7 @@ from random import random, choices
 
 def power_law(n: int, exp:float, minimum: float = 1, maximum: float = inf) -> list[int]:
     """
-    Sampling a discretized Pareto distribution.
+    Sampling a discrete Pareto distribution.
     If exp > 1 and minimum is unset (∞), the mean is (exp ⋅ minimum) / (exp − 1).
     If exp ≤ 1, mean is ∞ .
     
@@ -24,6 +24,7 @@ def power_law(n: int, exp:float, minimum: float = 1, maximum: float = inf) -> li
     v = map(lambda v: ((1-v)**(-(1/exp))), cdf_heights)
     final = map(lambda u: (round(minimum * u,)), v)
     return list(final)
+
 def power_law_sum_defined(n: int, reqsum: int, exp:float, minimum: int = 1, maximum: int|None = None) -> list[int]:
     """
 
@@ -68,6 +69,13 @@ def lancichinetti(N: int, average_degree: float, mixing_parameter: float, gamma:
     community_sizes = power_law_sum_defined(exp=β)
     homeless = list(range(N))
     community_assignment: list[list[int]] = [[]]*len(community_sizes)
+    assignment = choices(list(range(len(community_sizes))), k=len(homeless))
+    still_homeless: list[int] = []
+    for node_i in homeless:
+        if degrees_split[node_i][1] < community_sizes[assignment[node_i]]:
+            community_assignment[assignment[node_i]].append(node_i)
+        else:
+            still_homeless.append(node_i)
     while len(homeless) > 0:
         #homeless.sort(key=lambda x:random())
         assignment = choices(list(range(len(community_sizes))), k=len(homeless))
@@ -75,6 +83,9 @@ def lancichinetti(N: int, average_degree: float, mixing_parameter: float, gamma:
         for node_i in homeless:
             if degrees_split[node_i][1] < community_sizes[assignment[node_i]]:
                 community_assignment[assignment[node_i]].append(node_i)
+            else:
+                still_homeless.append(node_i)
+            
                             
     
     

@@ -3,20 +3,20 @@
 - "research collaboration"
 
 # Issues
-- Implementation of community synthesis (Lancichinetti et al.)
-    - [ ] Sampling a discrete power law / Pareto distribution with the following requirements:
+- Implementation of community synthesis (Lancichinetti et al.)   
+    - [ ] Sampling a discrete power law / Pareto distribution with the following requirements:   
         -∑x = preset value
         - ⌊x⌋ ≥ preset value
         - ⌈x⌉ ≤ preset value
         - γ known
-        - ̅x = preset value
+        - x̅ = preset value
     - I already have several implementations with some but not all of these.
 # Progress
 ## Implementations
 - [X] Greedy incremental clustering
 - [X] Dijkstra
 - [X] Floyd-Warshall
-- [x] Louvain community detection algorithms
+- [X] Louvain community detection algorithms
 - [ ] Leiden community detection algorithms
 ## Testing
 ### Basic unit testing

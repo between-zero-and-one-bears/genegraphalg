@@ -1,4 +1,7 @@
-__all__ = ['Any', 'Callable', 'TypeVar', 'Iterable', 'Sequence', 'access', 'assign', 'pop_edge', 'neighbors', 'binary_search', 'WeightedGraph', 'nodes_set', 'intersection', 'asym_difference', 'fs', 'invert_map', 'map_to_set', 'inf']
+__all__ = ['Any', 'Callable', 'TypeVar', 'Iterable', 'Sequence', 'access', 'assign', 'pop_edge', 'neighbors', 'binary_search', 'WeightedGraph', 'nodes_set', 'intersection', 'asym_difference', 'fs', 'invert_map', 'map_to_set', 'inf',
+           
+           
+           'show'] # remove for portable v.
 
 # For static typing.
 from typing import Any, TYPE_CHECKING, Callable, TypeVar, Iterable, Sequence, Mapping
@@ -147,3 +150,17 @@ def map_to_set(D: Mapping[Any, Any]) -> set[Any]:
     for key in D.keys():
         V.add(D[key])
     return V
+
+
+# NOT PORTABLE, ONLY FOR DEBUGGING
+import networkx
+import matplotlib.pyplot
+def show(G: WeightedGraph):
+    Gn: networkx.Graph = networkx.Graph()
+    for v1 in G.keys():
+        for v2 in G[v1].keys():
+            Gn.add_edge(v1, v2)
+    networkx.draw(Gn)
+    matplotlib.pyplot.show() 
+   # import math
+    #print(math.factorial(170000000))
