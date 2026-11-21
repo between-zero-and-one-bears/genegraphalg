@@ -5,7 +5,7 @@
 from core import *
 
 def floyd_warshall_no_reconstruction_linear(G: WeightedGraph) -> WeightedGraph:
-    nodes: list[Any] = list(nodes_set(G))
+    nodes: list[Any] = list(vertices_set(G))
     M: WeightedGraph = {}
     for a in range(len(nodes)-1):
         for b in range(a+1, len(nodes)):

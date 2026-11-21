@@ -3,21 +3,29 @@
 - "research collaboration"
 
 # Issues
-- Implementation of community synthesis (Lancichinetti et al.)   
-    - [ ] Sampling a discrete power law / Pareto distribution with the following requirements:   
-        -∑x = preset value
-        - ⌊x⌋ ≥ preset value
-        - ⌈x⌉ ≤ preset value
-        - γ known
-        - x̅ = preset value
-    - I already have several implementations with some but not all of these.
+- ~~Implementation of community synthesis (Lancichinetti et al.)~~
+    - [ ] ~~Sampling a discrete power law / Pareto distribution with the following requirements:~~   
+        - ~~∑x = preset value~~
+        - ~~⌊x⌋ ≥ preset value~~
+        - ~~⌈x⌉ ≤ preset value~~
+        - ~~γ known~~
+        - ~~x̅ = preset value~~
+    - ~~I already have several implementations with some but not all of these.~~
+- Implementation of the MᴇʀɢᴇNᴏᴅᴇꜱSᴜʙꜱᴇᴛ algorithm has been difficult so far. Also, several components of the Leiden algorithm implementation (listed in the file) have to be optimized.
 # Progress
 ## Implementations
+### Algorithms
 - [X] Greedy incremental clustering
 - [X] Dijkstra
 - [X] Floyd-Warshall
 - [X] Louvain community detection algorithms
 - [ ] Leiden community detection algorithms
+    - In progress, following the specification of [*From Louvain to Leiden: guaranteeing well-connected communities* (Traag et al., Scientific Reports 2019)](https://arxiv.org/pdf/1810.08473)
+### UX
+- [ ] Convenient command-line interface
+        - such as a .ps1 or .bat or .sh that runs the correct algorithm given that the file is added to PATH. 
+        - named a short name for convenience?
+- [ ] Porting minor dependencies (e.g. sets) to Perl.
 ## Testing
 ### Basic unit testing
 - [X] GIC
@@ -25,11 +33,17 @@
 - [ ] FW
 - [ ] LOU
 - [ ] LEI
+### Test with real-world data
+- [ ] GIC
+- [ ] DIJ
+- [ ] FW
+- [ ] LOU
+- [ ] LEI
 ### Robust randomized unit testing
 - [ ] GIC
 - [ ] DIJ
 - [ ] FW
-- [ ] Community synthesis
+- [ ] Community synthesis (find alternative method or fix sampling)
     - [ ] LOU
     - [ ] LEI
 ## Optimization

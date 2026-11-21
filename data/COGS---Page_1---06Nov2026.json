@@ -1,0 +1,527 @@
+{
+    "count": 6266336,
+    "next": "https://www.ncbi.nlm.nih.gov/research/cog/api/cog/?format=json&page=2",
+    "previous": null,
+    "results": [
+        {
+            "gene_tag": "A11Q_RS08405",
+            "footprint": "1-427",
+            "footprint_length": 427,
+            "bitscore": 455.0,
+            "evalue": 1.2e-158,
+            "profile_length": "432.0",
+            "prot_coord": "1-429",
+            "organism": {
+                "assembly_id": "GCF_000348725.1",
+                "genome_name": "Pseudobdellovibrio_exovorus_JSS",
+                "taxid": 1184267,
+                "category": {
+                    "name": "BDELLOVIBRIONOTA",
+                    "taxid": 3018035
+                }
+            },
+            "protein": {
+                "name": "WP_200860209.1",
+                "len": 427
+            },
+            "membership": {
+                "membership_class": 0,
+                "description": "footprint covers most of the protein and most of the COG profile"
+            },
+            "cog": {
+                "name": "Glutamate-1-semialdehyde aminotransferase",
+                "cogid": "COG0001",
+                "organism": 1715,
+                "proteins": 2497,
+                "genes": [
+                    "HemL"
+                ],
+                "pdbs": [
+                    "2CFB"
+                ],
+                "pathways": [
+                    "Heme biosynthesis"
+                ],
+                "pubmeds": [
+                    2045363
+                ],
+                "funcats": [
+                    {
+                        "name": "H",
+                        "color": "DCDCFC",
+                        "description": "Coenzyme transport and metabolism",
+                        "order": 0
+                    }
+                ]
+            }
+        },
+        {
+            "gene_tag": "A1s21148_RS00465",
+            "footprint": "1-452",
+            "footprint_length": 452,
+            "bitscore": 350.0,
+            "evalue": 4.03e-117,
+            "profile_length": "432.0",
+            "prot_coord": "2-431",
+            "organism": {
+                "assembly_id": "GCF_002287925.1",
+                "genome_name": "Candidatus_Planktophila_lacus",
+                "taxid": 1884913,
+                "category": {
+                    "name": "ACTINOMYCETOTA",
+                    "taxid": 201174
+                }
+            },
+            "protein": {
+                "name": "WP_095670545.1",
+                "len": 452
+            },
+            "membership": {
+                "membership_class": 0,
+                "description": "footprint covers most of the protein and most of the COG profile"
+            },
+            "cog": {
+                "name": "Glutamate-1-semialdehyde aminotransferase",
+                "cogid": "COG0001",
+                "organism": 1715,
+                "proteins": 2497,
+                "genes": [
+                    "HemL"
+                ],
+                "pdbs": [
+                    "2CFB"
+                ],
+                "pathways": [
+                    "Heme biosynthesis"
+                ],
+                "pubmeds": [
+                    2045363
+                ],
+                "funcats": [
+                    {
+                        "name": "H",
+                        "color": "DCDCFC",
+                        "description": "Coenzyme transport and metabolism",
+                        "order": 0
+                    }
+                ]
+            }
+        },
+        {
+            "gene_tag": "A1s21148_RS07035",
+            "footprint": "1-464",
+            "footprint_length": 464,
+            "bitscore": 366.0,
+            "evalue": 2.82e-123,
+            "profile_length": "432.0",
+            "prot_coord": "1-430",
+            "organism": {
+                "assembly_id": "GCF_002287925.1",
+                "genome_name": "Candidatus_Planktophila_lacus",
+                "taxid": 1884913,
+                "category": {
+                    "name": "ACTINOMYCETOTA",
+                    "taxid": 201174
+                }
+            },
+            "protein": {
+                "name": "WP_095671870.1",
+                "len": 464
+            },
+            "membership": {
+                "membership_class": 0,
+                "description": "footprint covers most of the protein and most of the COG profile"
+            },
+            "cog": {
+                "name": "Glutamate-1-semialdehyde aminotransferase",
+                "cogid": "COG0001",
+                "organism": 1715,
+                "proteins": 2497,
+                "genes": [
+                    "HemL"
+                ],
+                "pdbs": [
+                    "2CFB"
+                ],
+                "pathways": [
+                    "Heme biosynthesis"
+                ],
+                "pubmeds": [
+                    2045363
+                ],
+                "funcats": [
+                    {
+                        "name": "H",
+                        "color": "DCDCFC",
+                        "description": "Coenzyme transport and metabolism",
+                        "order": 0
+                    }
+                ]
+            }
+        },
+        {
+            "gene_tag": "A2CP1_RS22610",
+            "footprint": "1-430",
+            "footprint_length": 430,
+            "bitscore": 569.0,
+            "evalue": 1e-200,
+            "profile_length": "432.0",
+            "prot_coord": "2-419",
+            "organism": {
+                "assembly_id": "GCF_000022145.1",
+                "genome_name": "Anaeromyxobacter_dehalogenans_2CP-1",
+                "taxid": 455488,
+                "category": {
+                    "name": "MYXOCOCCOTA",
+                    "taxid": 2818505
+                }
+            },
+            "protein": {
+                "name": "WP_015935494.1",
+                "len": 430
+            },
+            "membership": {
+                "membership_class": 0,
+                "description": "footprint covers most of the protein and most of the COG profile"
+            },
+            "cog": {
+                "name": "Glutamate-1-semialdehyde aminotransferase",
+                "cogid": "COG0001",
+                "organism": 1715,
+                "proteins": 2497,
+                "genes": [
+                    "HemL"
+                ],
+                "pdbs": [
+                    "2CFB"
+                ],
+                "pathways": [
+                    "Heme biosynthesis"
+                ],
+                "pubmeds": [
+                    2045363
+                ],
+                "funcats": [
+                    {
+                        "name": "H",
+                        "color": "DCDCFC",
+                        "description": "Coenzyme transport and metabolism",
+                        "order": 0
+                    }
+                ]
+            }
+        },
+        {
+            "gene_tag": "A4G13_RS02330",
+            "footprint": "1-427",
+            "footprint_length": 427,
+            "bitscore": 642.0,
+            "evalue": 1e-200,
+            "profile_length": "432.0",
+            "prot_coord": "4-420",
+            "organism": {
+                "assembly_id": "GCF_011455875.1",
+                "genome_name": "Basfia_succiniciproducens_JF4016",
+                "taxid": 653940,
+                "category": {
+                    "name": "GAMMAPROTEOBACTERIA",
+                    "taxid": 1236
+                }
+            },
+            "protein": {
+                "name": "WP_090654556.1",
+                "len": 427
+            },
+            "membership": {
+                "membership_class": 0,
+                "description": "footprint covers most of the protein and most of the COG profile"
+            },
+            "cog": {
+                "name": "Glutamate-1-semialdehyde aminotransferase",
+                "cogid": "COG0001",
+                "organism": 1715,
+                "proteins": 2497,
+                "genes": [
+                    "HemL"
+                ],
+                "pdbs": [
+                    "2CFB"
+                ],
+                "pathways": [
+                    "Heme biosynthesis"
+                ],
+                "pubmeds": [
+                    2045363
+                ],
+                "funcats": [
+                    {
+                        "name": "H",
+                        "color": "DCDCFC",
+                        "description": "Coenzyme transport and metabolism",
+                        "order": 0
+                    }
+                ]
+            }
+        },
+        {
+            "gene_tag": "A4G17_RS03560",
+            "footprint": "1-427",
+            "footprint_length": 427,
+            "bitscore": 626.0,
+            "evalue": 1e-200,
+            "profile_length": "432.0",
+            "prot_coord": "4-430",
+            "organism": {
+                "assembly_id": "GCF_011455495.1",
+                "genome_name": "Frederiksenia_canicola_HPA_21",
+                "taxid": 123824,
+                "category": {
+                    "name": "GAMMAPROTEOBACTERIA",
+                    "taxid": 1236
+                }
+            },
+            "protein": {
+                "name": "WP_123957578.1",
+                "len": 427
+            },
+            "membership": {
+                "membership_class": 0,
+                "description": "footprint covers most of the protein and most of the COG profile"
+            },
+            "cog": {
+                "name": "Glutamate-1-semialdehyde aminotransferase",
+                "cogid": "COG0001",
+                "organism": 1715,
+                "proteins": 2497,
+                "genes": [
+                    "HemL"
+                ],
+                "pdbs": [
+                    "2CFB"
+                ],
+                "pathways": [
+                    "Heme biosynthesis"
+                ],
+                "pubmeds": [
+                    2045363
+                ],
+                "funcats": [
+                    {
+                        "name": "H",
+                        "color": "DCDCFC",
+                        "description": "Coenzyme transport and metabolism",
+                        "order": 0
+                    }
+                ]
+            }
+        },
+        {
+            "gene_tag": "A4U99_RS04285",
+            "footprint": "1-426",
+            "footprint_length": 426,
+            "bitscore": 569.0,
+            "evalue": 1e-200,
+            "profile_length": "432.0",
+            "prot_coord": "7-429",
+            "organism": {
+                "assembly_id": "GCF_001688625.2",
+                "genome_name": "Flavonifractor_plautii_YL31",
+                "taxid": 292800,
+                "category": {
+                    "name": "CLOSTRIDIA",
+                    "taxid": 186801
+                }
+            },
+            "protein": {
+                "name": "WP_065534139.1",
+                "len": 426
+            },
+            "membership": {
+                "membership_class": 0,
+                "description": "footprint covers most of the protein and most of the COG profile"
+            },
+            "cog": {
+                "name": "Glutamate-1-semialdehyde aminotransferase",
+                "cogid": "COG0001",
+                "organism": 1715,
+                "proteins": 2497,
+                "genes": [
+                    "HemL"
+                ],
+                "pdbs": [
+                    "2CFB"
+                ],
+                "pathways": [
+                    "Heme biosynthesis"
+                ],
+                "pubmeds": [
+                    2045363
+                ],
+                "funcats": [
+                    {
+                        "name": "H",
+                        "color": "DCDCFC",
+                        "description": "Coenzyme transport and metabolism",
+                        "order": 0
+                    }
+                ]
+            }
+        },
+        {
+            "gene_tag": "A4W93_RS24110",
+            "footprint": "1-438",
+            "footprint_length": 438,
+            "bitscore": 539.0,
+            "evalue": 1e-200,
+            "profile_length": "432.0",
+            "prot_coord": "3-427",
+            "organism": {
+                "assembly_id": "GCF_002116905.1",
+                "genome_name": "Rhizobacter_gummiphilus_NS21",
+                "taxid": 946333,
+                "category": {
+                    "name": "BETAPROTEOBACTERIA",
+                    "taxid": 28216
+                }
+            },
+            "protein": {
+                "name": "WP_085753032.1",
+                "len": 438
+            },
+            "membership": {
+                "membership_class": 0,
+                "description": "footprint covers most of the protein and most of the COG profile"
+            },
+            "cog": {
+                "name": "Glutamate-1-semialdehyde aminotransferase",
+                "cogid": "COG0001",
+                "organism": 1715,
+                "proteins": 2497,
+                "genes": [
+                    "HemL"
+                ],
+                "pdbs": [
+                    "2CFB"
+                ],
+                "pathways": [
+                    "Heme biosynthesis"
+                ],
+                "pubmeds": [
+                    2045363
+                ],
+                "funcats": [
+                    {
+                        "name": "H",
+                        "color": "DCDCFC",
+                        "description": "Coenzyme transport and metabolism",
+                        "order": 0
+                    }
+                ]
+            }
+        },
+        {
+            "gene_tag": "A4Z71_RS02660",
+            "footprint": "1-451",
+            "footprint_length": 451,
+            "bitscore": 346.0,
+            "evalue": 7.45e-116,
+            "profile_length": "432.0",
+            "prot_coord": "1-431",
+            "organism": {
+                "assembly_id": "GCF_001854225.1",
+                "genome_name": "Candidatus_Rhodoluna_planktonica_MWH-Dar1",
+                "taxid": 535712,
+                "category": {
+                    "name": "ACTINOMYCETOTA",
+                    "taxid": 201174
+                }
+            },
+            "protein": {
+                "name": "WP_070954418.1",
+                "len": 451
+            },
+            "membership": {
+                "membership_class": 0,
+                "description": "footprint covers most of the protein and most of the COG profile"
+            },
+            "cog": {
+                "name": "Glutamate-1-semialdehyde aminotransferase",
+                "cogid": "COG0001",
+                "organism": 1715,
+                "proteins": 2497,
+                "genes": [
+                    "HemL"
+                ],
+                "pdbs": [
+                    "2CFB"
+                ],
+                "pathways": [
+                    "Heme biosynthesis"
+                ],
+                "pubmeds": [
+                    2045363
+                ],
+                "funcats": [
+                    {
+                        "name": "H",
+                        "color": "DCDCFC",
+                        "description": "Coenzyme transport and metabolism",
+                        "order": 0
+                    }
+                ]
+            }
+        },
+        {
+            "gene_tag": "A4Z71_RS06535",
+            "footprint": "1-433",
+            "footprint_length": 433,
+            "bitscore": 522.0,
+            "evalue": 1e-200,
+            "profile_length": "432.0",
+            "prot_coord": "1-417",
+            "organism": {
+                "assembly_id": "GCF_001854225.1",
+                "genome_name": "Candidatus_Rhodoluna_planktonica_MWH-Dar1",
+                "taxid": 535712,
+                "category": {
+                    "name": "ACTINOMYCETOTA",
+                    "taxid": 201174
+                }
+            },
+            "protein": {
+                "name": "WP_070955089.1",
+                "len": 433
+            },
+            "membership": {
+                "membership_class": 0,
+                "description": "footprint covers most of the protein and most of the COG profile"
+            },
+            "cog": {
+                "name": "Glutamate-1-semialdehyde aminotransferase",
+                "cogid": "COG0001",
+                "organism": 1715,
+                "proteins": 2497,
+                "genes": [
+                    "HemL"
+                ],
+                "pdbs": [
+                    "2CFB"
+                ],
+                "pathways": [
+                    "Heme biosynthesis"
+                ],
+                "pubmeds": [
+                    2045363
+                ],
+                "funcats": [
+                    {
+                        "name": "H",
+                        "color": "DCDCFC",
+                        "description": "Coenzyme transport and metabolism",
+                        "order": 0
+                    }
+                ]
+            }
+        }
+    ]
+}

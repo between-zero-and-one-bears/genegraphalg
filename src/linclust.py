@@ -23,7 +23,7 @@ def greedy_incremental_clustering(G: WeightedGraph, /, quality: Callable[[Any], 
             'cluster' includes the 'center' iff 'include_ctr_in_clust_list' is true.
             
     """
-    nodes = nodes_set(G)
+    nodes = vertices_set(G)
     nodes_list: list[Any] = list(nodes)
     if quality == None:
         # sum all weights of edges to node
