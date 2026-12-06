@@ -6,7 +6,7 @@ __all__ = ['get_modularity', 'louvain', ]
 from typing import Mapping
 from core import *
 import random
-type InverseMapPartition[ElementType] = Mapping[int, Iterable[ElementType]]
+type InverseMapPartition[ElementType] = Mapping[int, Sequence[ElementType]]
 
 def get_modularities(G: WeightedGraph, communities: Iterable[Iterable[Any]]) -> list[float]:
     m = 0.0
@@ -234,21 +234,44 @@ def leiden(G: WeightedGraph, y:float = 1/7) -> MapPartition:
     """
     # Refer to [[https://arxiv.org/pdf/1810.08473]],  page 15.
     done = False
-    IntermediatePartitions: list[MapPartition] = []
-    InverseIntermediatePartitions: list[InverseMapPartition] = []
+    
+    PastPartition: MapPartition = __leiden_SingletonPartition(vertices_set(G))
+    CurrentPartition: MapPartition = PastPartition 
+    InversePastPartition = invert_map(PastPartition)
+    
+    #PastPartitions: list[MapPartition] = []
+    #InvPastPartitions: list[InverseMapPartition] = []
     # Tier 0: original vertices / singleton partitions
     while not done:
-        P = __leiden_MoveNodesFast(G=G, P=P, IPS=InverseIntermediatePartitions, y=y) # Tier k ↦ Tier k+1 communities
-        done = len(range_of_map(P)) == len(vertices_set(G))
+        CurrentPartition = __leiden_MoveNodesFast(G=G, P=CurrentPartition, IPP=InversePastPartition, y=y) # Tier k ↦ Tier k+1 communities
+        done = len(range_of_map(CurrentPartition)) == len(vertices_set(G))
         if not done:
-            P_refined = __leiden_RefinePartition(G, P) 
+            P_refined = __leiden_RefinePartition(G=G, P=CurrentPartition, RS=RS, y=y) 
             G = __leiden_AggregateGraph(G, P_refined)
-        IntermediatePartitions.append(P_refined)
-        InverseIntermediatePartitions.append(invert_map(P_refined))
+        __leiden_pair_flatten(PastPartition, CurrentPartition)
+        InversePastPartition = invert_map(PastPartition)
+        RS = {c: len(InversePastPartition[c]) for c in InversePastPartition.keys()} #type:ignore
+        
+        #PastPartitions.append(P_refined)
+        #InvPastPartitions.append(invert_map(P_refined))
     
     
     return {} # temp
 ...
+def __leiden_pair_flatten(P1: MapPartition, P2: MapPartition) -> MapPartition:
+    """
+    
+    Args:
+        P1 (MapPartition): _description_
+        P2 (MapPartition): _description_
+
+    Returns:
+        MapPartition: Result[u] = P2[P1[u]]
+    """
+    Result: MapPartition = {}
+    for u in P1.keys():
+        Result[u] = P2[P1[u]]
+    return Result
 def __leiden_FlattenPartitionSequence(PS: list[MapPartition]) -> MapPartition:
     """
     Flattens a partition hierarchy. The last partition in the list maps to the final communities.
@@ -260,26 +283,15 @@ def __leiden_FlattenPartitionSequence(PS: list[MapPartition]) -> MapPartition:
     Returns:
         MapPartition: _description_
     """
-    def __pair_flatten(P1: MapPartition, P2: MapPartition) -> MapPartition:
-        """
-        
-        Args:
-            P1 (MapPartition): _description_
-            P2 (MapPartition): _description_
-
-        Returns:
-            MapPartition: Result[u] = P2[P1[u]]
-        """
-        Result: MapPartition = {}
-        for u in P1.keys():
-            Result[u] = P2[P1[u]]
-        return Result
+    
     ...
     while len(PS) > 1:
         # Implementation 1:
         P2 = PS.pop(-1) # Remove the last element of the list and store it
-        PS[-1] = __pair_flatten(PS[-1], P2) # Add popped to new last element
+        PS[-1] = __leiden_pair_flatten(PS[-1], P2) # Add popped to new last element
     return PS[0]
+...
+
 ...
 def __leiden_MoveNodesFast(G: WeightedGraph, P: MapPartition, IPS: list[InverseMapPartition], y: float) -> MapPartition:
     """
@@ -325,11 +337,11 @@ def __leiden_MoveNodesFast(G: WeightedGraph, P: MapPartition, IPS: list[InverseM
     ...
     return P
 ...
-def __leiden_RefinePartition[V](G: WeightedGraph[V], P: MapPartition[V]) -> MapPartition[int]: 
+def __leiden_RefinePartition[V](G: WeightedGraph[V], P: MapPartition[V],  RS: dict[V, int], y: float) -> MapPartition[int]: 
     P_refined = __leiden_SingletonPartition(vertices_set(G))
     P_inv = invert_map(P)
     for c in P_inv.keys():
-        P_refined = __leiden_MergeNodesSubset(G, P_refined, P_inv[c])
+        P_refined = __leiden_MergeNodesSubset(G, P_refined, P_inv[c], RS=RS, y=y)
     return P_refined
 ...
 def __leiden_MergeNodesSubset[V](G: WeightedGraph[V], P: MapPartition[V], S: Iterable[V], RS: dict[V, int], y: float,) -> MapPartition:
